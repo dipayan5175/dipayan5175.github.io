@@ -242,6 +242,37 @@
   });
 
   /**
+   * Gallery slider
+   */
+  new Swiper('.gallery-slider', {
+    speed: 600,
+    loop: true,
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false
+    },
+    spaceBetween: 24,
+    slidesPerView: 1,
+    pagination: {
+      el: '.gallery-slider .swiper-pagination',
+      type: 'bullets',
+      clickable: true
+    },
+    navigation: {
+      nextEl: '.gallery-slider .swiper-button-next',
+      prevEl: '.gallery-slider .swiper-button-prev'
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 2
+      },
+      1200: {
+        slidesPerView: 3
+      }
+    }
+  });
+
+  /**
    * Animation on scroll
    */
   window.addEventListener('load', () => {
