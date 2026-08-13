@@ -23,7 +23,7 @@ The site is a single-page academic portfolio focused on research, publications, 
 - `assets/js/main.js` - Template JavaScript for navigation, animation, and scrolling behavior.
 - `assets/img/website.jpg` - Sidebar/profile photo.
 - `assets/img/background.jpg` - Hero background image.
-- `Academic_CV-Dipayan.pdf` - Linked academic CV.
+- `documents/Academic_CV-Dipayan.pdf` - Linked academic CV.
 
 ## Preview Locally
 
