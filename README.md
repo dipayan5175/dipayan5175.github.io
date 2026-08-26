@@ -8,7 +8,8 @@ The site is a single-page academic portfolio focused on research, publications, 
 
 - Home
 - About
-- Work & Academics
+- Experience
+- Education
 - Research
   - Conference Papers
   - Workshops
