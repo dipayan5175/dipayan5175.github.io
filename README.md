@@ -14,6 +14,7 @@ The site is a single-page academic portfolio focused on research, publications, 
   - Conference Papers
   - Workshops
   - Posters
+- Services
 - CV
 - Contact
 
