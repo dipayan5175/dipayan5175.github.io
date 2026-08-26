@@ -7,7 +7,6 @@ The site is a single-page academic portfolio focused on research, publications, 
 ## Site Sections
 
 - Home
-- About
 - Education
 - Experience
 - Research
