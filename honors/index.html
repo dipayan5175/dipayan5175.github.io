@@ -1,0 +1,131 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <title>Honors &amp; Service | Dipayan Banik</title> <meta name="description" content="Academic portfolio of Dipayan Banik, software engineering researcher and data science practitioner."> <meta name="keywords" content="Dipayan Banik, empirical software engineering, LLM agents, code review agents, power systems, data science"> <link rel="icon" href="data:image/svg+xml,&lt;svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'&gt;&lt;text%20y='.9em'%20font-size='90'&gt;%F0%9F%8E%93&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Source+Serif+4:wght@600;700&amp;display=swap"> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <script>
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script> <style>
+    :root { --bg: #f8f6f2; --panel: #fff; --band: #f1ede7; --text: #2a2925; --muted: #6b675f; --line: #e3ded5; --accent: #17766e; --tint: #e6f0ec; --dark: #2a2925; --on-dark: #fff; }
+    :root[data-theme="dark"] { --bg: #171614; --panel: #201f1c; --band: #1d1c19; --text: #ebe8e1; --muted: #a8a399; --line: #34322d; --accent: #5fc2b6; --tint: #1d302c; --dark: #ebe8e1; --on-dark: #171614; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+    body { display: flex; flex-direction: column; min-height: 100vh; }
+    main { flex: 1 0 auto; }
+    body { background: var(--bg); color: var(--text); font: 16px/1.7 "DM Sans", system-ui, sans-serif; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 940px; margin: 0 auto; padding: 0 20px; }
+    header { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+    nav { display: flex; align-items: center; gap: 22px; height: 62px; overflow-x: auto; white-space: nowrap; }
+    .brand { display: flex; align-items: center; gap: 8px; font: 700 18px "Source Serif 4", Georgia, serif; color: var(--text); margin-right: 8px; }
+    .brand b { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 6px; background: var(--accent); color: var(--panel); font-size: 12px; }
+    .brand:hover { text-decoration: none; }
+    nav .link { color: var(--muted); font-size: 14px; font-weight: 500; padding: 4px 0; border-bottom: 2px solid transparent; }
+    nav .link:hover { color: var(--text); text-decoration: none; }
+    nav .link.active { color: var(--accent); border-bottom-color: var(--accent); }
+    nav button { margin-left: auto; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--text); cursor: pointer; }
+    .hero { display: flex; justify-content: space-between; align-items: center; gap: 32px; padding-top: 48px; }
+    h1, h2, h4 { font-family: "Source Serif 4", Georgia, serif; }
+    h1 { font-size: 44px; line-height: 1.15; margin-bottom: 8px; }
+    .role { font-style: italic; font-size: 18px; line-height: 1.55; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 16px; }
+    .button { border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 999px; padding: 6px 18px; font-size: 14px; font-weight: 700; }
+    .button.solid { background: var(--dark); border-color: var(--dark); color: var(--on-dark); }
+    .social { display: flex; gap: 20px; font-size: 20px; }
+    .social a { color: var(--muted); }
+    .social a:hover { color: var(--accent); }
+    .photo { width: 210px; height: 210px; border-radius: 50%; object-fit: cover; flex: none; border: 4px solid var(--panel); box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin-top: 26px; }
+    .tags li { border: 1px solid var(--accent); background: var(--tint); color: var(--accent); border-radius: 999px; padding: 3px 14px; font-size: 12px; font-weight: 700; }
+    .bio { margin-top: 20px; }
+    .bio p { margin-bottom: 12px; }
+    section { padding-top: 52px; }
+    h2 { font-size: 28px; line-height: 1.3; margin-bottom: 20px; }
+    h2::after { content: ""; display: block; width: 32px; height: 2px; background: var(--accent); margin-top: 8px; }
+    h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 10px; }
+    h4 { font-size: 17px; line-height: 1.4; }
+    .card, .area { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+    .card { padding: 18px 22px; margin-bottom: 12px; }
+    .news { list-style: none; }
+    .news li { padding: 9px 0; font-size: 15px; }
+    .news li:not([hidden]) ~ li:not([hidden]) { border-top: 1px solid var(--line); }
+    .news .when { display: block; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .band { background: var(--band); border-block: 1px solid var(--line); margin-top: 52px; padding-bottom: 44px; }
+    .band section { padding-top: 40px; }
+    .areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .area { border-top: 3px solid var(--accent); padding: 20px; }
+    .area i { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 12px; background: var(--tint); color: var(--accent); font-size: 22px; margin-bottom: 14px; }
+    .area p { color: var(--muted); font-size: 14px; margin-top: 6px; }
+    .when, .meta, .authors { color: var(--muted); font-size: 14px; }
+    ol.bibliography, ul.plain { list-style: none; }
+    ol.bibliography { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 4px 24px; }
+    ol.bibliography li:not([hidden]) ~ li:not([hidden]) { border-top: 1px solid var(--line); }
+    .pub { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding: 20px 0; }
+    .abbr { border: 1px solid var(--accent); background: var(--tint); color: var(--accent); border-radius: 999px; padding: 1px 12px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+    .pub h4 a { color: var(--text); }
+    .pub h4 a:hover { color: var(--accent); }
+    .authors { margin-top: 4px; }
+    .authors strong { color: var(--text); }
+    .meta { font-style: italic; }
+    .award { color: var(--accent); font-size: 14px; font-weight: 700; margin-top: 4px; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .links a, .links button { border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--muted); font: 700 11px/1 "DM Sans", system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; padding: 7px 14px; cursor: pointer; }
+    .links a.primary { background: var(--dark); border-color: var(--dark); color: var(--on-dark); }
+    .links a:hover, .links button:hover, .links button[aria-expanded="true"] { border-color: var(--accent); text-decoration: none; }
+    .links a:not(.primary):hover, .links button:hover, .links button[aria-expanded="true"] { color: var(--accent); }
+    pre { margin-top: 10px; padding: 12px; background: var(--band); border-radius: 8px; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .search { width: 100%; max-width: 360px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font: inherit; font-size: 14px; }
+    .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; }
+    details { margin-top: 8px; font-size: 14px; }
+    summary { cursor: pointer; color: var(--accent); font-weight: 500; }
+    details ul { margin: 8px 0 0 18px; }
+    ul.plain li { padding: 4px 0; }
+    footer { background: var(--band); border-top: 1px solid var(--line); margin-top: 72px; padding: 40px 0 20px; font-size: 14px; color: var(--muted); }
+    .columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .columns h3 { margin: 0 0 10px; }
+    .columns a { display: block; color: var(--muted); overflow-wrap: anywhere; }
+    .legal { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 16px; text-align: center; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+    #progress { position: fixed; top: 62px; left: 0; height: 2px; width: 0; background: var(--accent); z-index: 11; }
+    #totop { position: fixed; right: 20px; bottom: 20px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+    [hidden] { display: none !important; }
+    @media (max-width: 700px) {
+      .hero { flex-direction: column-reverse; align-items: flex-start; padding-top: 32px; }
+      h1 { font-size: 36px; }
+      .photo { width: 150px; height: 150px; }
+      .areas, .columns { grid-template-columns: 1fr; }
+      .pub { grid-template-columns: 1fr; gap: 8px; }
+      .pub > div:first-child { order: -1; }
+    }
+  </style> </head> <body> <header> <nav class="wrap" aria-label="Sections"> <a class="brand" href="/"><b>DB</b> Dipayan Banik</a> <a class="link" href="/">About</a> <a class="link" href="/publications/">Publications</a> <a class="link" href="/experience/">Experience</a> <a class="link" href="/education/">Education</a> <a class="link active" href="/honors/">Honors &amp; Service</a> <button type="button" id="theme" aria-label="Switch light or dark theme"><i class="fa-solid fa-circle-half-stroke"></i></button> </nav> </header> <div id="progress"></div> <button type="button" id="totop" aria-label="Back to top" hidden><i class="fa-solid fa-arrow-up"></i></button> <main> <div class="wrap"> <section id="service"> <h2>Honors and Service</h2> <h3>Honors and Awards</h3> <ul class="plain"> <li> <strong>Distinguished Mining Challenge Best Presentation Award</strong>, Mining Software Repositories (MSR 2026), 2026</li> <li> <strong>Summa Cum Laude</strong>, Tennessee Technological University, 2021</li> <li> <strong>Best Poster Award Winner (Graduate Student Category)</strong>, Tennessee Tech Student Research and Creative Inquiry, 2020</li> <li> <strong>International Merit Scholarship</strong>, Tennessee Technological University, 2017</li> <li> <strong>International Multinational Enhancement Service Scholarship</strong>, Tennessee Technological University, 2017</li> </ul> <h3>Professional Service</h3> <ul class="plain"> <li> <strong>Program Committee Member:</strong> ICSE 2027 Artifact Evaluation; AgenticSE Workshop at AAAI 2027; BLP Workshop at NAACL 2027 </li> <li> <strong>Reviewer:</strong> Empirical Software Engineering (EMSE), Agentic SE Special Issue; IEEE PES Grid Edge Technologies 2027 </li> <li> <strong>Professional Member:</strong> ACM, IEEE </li> <li> <strong>Treasurer:</strong> Bangladesh Student Association, Tennessee Tech (2020–2021) </li> <li> <strong>Student Volunteer:</strong> InfoSec Conference Nashville (2021) </li> </ul> </section> </div> </main> <footer> <div class="wrap"> <div class="columns"> <div> <h3>About</h3> <p>Dipayan Banik<br>Software Engineering Researcher · Engineer II<br>Danovo Energy Solutions, a Quanta Services company</p> </div> <div> <h3>Contact</h3> <a href="mailto:dipayan5175@gmail.com">dipayan5175@gmail.com</a> </div> <div> <h3>Links</h3> <a href="https://scholar.google.com/citations?user=tGI5rHoAAAAJ" rel="external nofollow noopener" target="_blank">Google Scholar</a> <a href="https://orcid.org/0009-0009-5665-3071" rel="external nofollow noopener" target="_blank">ORCID</a> <a href="https://github.com/dipayan5175" rel="external nofollow noopener" target="_blank">GitHub</a> <a href="https://www.linkedin.com/in/banik42" rel="external nofollow noopener" target="_blank">LinkedIn</a> </div> </div> <p class="legal">© 2026 Dipayan Banik</p> </div> </footer> <script>
+    document.getElementById("theme").addEventListener("click", function () {
+      var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem("theme", next);
+    });
+    document.querySelectorAll(".bib-toggle").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var pre = button.closest(".pub").querySelector("pre");
+        pre.hidden = !pre.hidden;
+        button.setAttribute("aria-expanded", !pre.hidden);
+      });
+    });
+    var search = document.getElementById("search");
+    if (search) search.addEventListener("input", function (event) {
+      var term = event.target.value.trim().toLowerCase();
+      document.querySelectorAll("#publications .group").forEach(function (group) {
+        var shown = 0;
+        group.querySelectorAll("ol.bibliography li").forEach(function (li) {
+          var card = li.querySelector(".pub").cloneNode(true);
+          card.querySelectorAll("pre, .links").forEach(function (n) { n.remove(); });
+          li.hidden = !card.textContent.toLowerCase().includes(term);
+          if (!li.hidden) shown += 1;
+        });
+        group.hidden = shown === 0;
+      });
+    });
+    var bar = document.getElementById("progress"), top_ = document.getElementById("totop");
+    function progress() {
+      var max = document.documentElement.scrollHeight - innerHeight;
+      bar.style.width = (max > 0 ? scrollY / max * 100 : 0) + "%";
+      top_.hidden = scrollY < 400;
+    }
+    addEventListener("scroll", progress, { passive: true });
+    top_.addEventListener("click", function () { scrollTo({ top: 0 }); });
+    progress();
+  </script> </body> </html>
