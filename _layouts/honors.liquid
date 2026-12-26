@@ -1,0 +1,13 @@
+---
+layout: site
+---
+{% assign cv = site.data.cv.cv.sections %}
+<div class="wrap">
+      <section id="service">
+        <h2>Honors and Service</h2>
+        <h3>Honors and Awards</h3>
+        <ul class="plain">{% for a in cv.Awards %}<li><strong>{{ a.title }}</strong>, {{ a.awarder }}, {{ a.date }}{% if a.summary %}<br><span class="meta">{{ a.summary }}</span>{% endif %}</li>{% endfor %}</ul>
+        <h3>Professional Service</h3>
+        <ul class="plain">{% for item in cv.Service %}<li>{{ item.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>
+      </section>
+</div>

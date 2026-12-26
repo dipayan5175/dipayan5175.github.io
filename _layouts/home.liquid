@@ -1,0 +1,52 @@
+---
+layout: site
+---
+{% assign cv = site.data.cv.cv.sections %}
+    <div class="wrap">
+      <div id="about" class="hero">
+        <div>
+          <h1>{{ site.first_name }} {{ site.last_name }}</h1>
+          <p class="role">{{ site.data.profile.role }}<br>{{ site.data.profile.affiliation }}</p>
+          <div class="buttons">
+            <a class="button solid" href="{{ page.cv_pdf | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i> CV</a>
+          </div>
+          <div class="social">
+            <a href="mailto:{{ site.data.socials.email }}" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+            <a href="https://orcid.org/{{ site.data.socials.orcid_id }}" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
+            <a href="https://github.com/{{ site.data.socials.github_username }}" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <img class="photo" src="{{ page.photo | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }}">
+      </div>
+
+      <ul class="tags">{% for tag in page.interests %}<li>{{ tag }}</li>{% endfor %}</ul>
+
+      <div class="bio">
+        {{ content }}
+      </div>
+
+      <section id="news">
+        <h2>News</h2>
+        {% assign news = site.data.news | sort: "date" | reverse %}
+        <ul class="card news" id="news-list">
+          {% for item in news %}<li data-date="{{ item.date }}"{% if forloop.index > 5 %} hidden{% endif %}><span class="when">{% if item.date.size > 4 %}{{ item.date | append: "-01" | date: "%b %Y" }}{% else %}{{ item.date }}{% endif %}</span><span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>{% endfor %}
+        </ul>
+        <script>
+          // Show the last 3 months (by the visitor's date). If there is nothing that recent, show the 5 latest items.
+          (function () {
+            var items = Array.prototype.slice.call(document.querySelectorAll("#news-list li"));
+            var now = new Date();
+            var oldest = now.getFullYear() * 12 + now.getMonth() - 2;
+            var recent = items.filter(function (li) {
+              var parts = li.dataset.date.split("-");
+              return parts.length > 1 && parts[0] * 12 + (parts[1] - 1) >= oldest;
+            });
+            var shown = recent.length ? recent : items.slice(0, 5);
+            items.forEach(function (li) { li.hidden = shown.indexOf(li) === -1; });
+          })();
+        </script>
+      </section>
+    </div>
+

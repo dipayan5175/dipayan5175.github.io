@@ -1,0 +1,21 @@
+---
+layout: site
+---
+<div class="wrap">
+      <section id="publications">
+        <h2>Publications</h2>
+        <input type="search" id="search" class="search" placeholder="Search publications" aria-label="Search publications">
+        <div class="group">
+        <h3>Conference Proceedings</h3>
+        {% bibliography --template pub --group_by none --query @*[keywords=conference] %}
+        </div>
+        <div class="group">
+        <h3>Workshop Papers and Talks</h3>
+        {% bibliography --template pub --group_by none --query @*[keywords=workshop] %}
+        </div>
+        <div class="group">
+        <h3>Posters and Student Research</h3>
+        {% bibliography --template pub --group_by none --query @*[keywords=poster] %}
+        </div>
+      </section>
+</div>
