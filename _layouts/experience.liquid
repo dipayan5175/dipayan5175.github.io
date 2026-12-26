@@ -1,0 +1,43 @@
+---
+layout: site
+---
+{% assign cv = site.data.cv.cv.sections %}
+<div class="wrap">
+      <section id="experience">
+        <h2>Professional Experience</h2>
+      {% for job in cv.Experience %}
+        <article class="card">
+          <div class="row">
+            <h4>{{ job.position }}</h4>
+            <span class="when">{% if job.dates %}{{ job.dates }}{% else %}{{ job.start_date | append: "-01" | date: "%b %Y" }} – {% if job.end_date == "present" %}Present{% else %}{{ job.end_date | append: "-01" | date: "%b %Y" }}{% endif %}{% endif %}</span>
+          </div>
+          <p class="meta">{{ job.company }} · {{ job.location }}</p>
+          {% if job.highlights %}
+            <details>
+              <summary>Responsibilities</summary>
+              <ul>{% for h in job.highlights %}<li>{{ h }}</li>{% endfor %}</ul>
+            </details>
+          {% endif %}
+        </article>
+      {% endfor %}
+      </section>
+
+      <section id="academic">
+        <h2>Academic Experience</h2>
+      {% for job in cv["Academic Experience"] %}
+        <article class="card">
+          <div class="row">
+            <h4>{{ job.position }}</h4>
+            <span class="when">{% if job.dates %}{{ job.dates }}{% else %}{{ job.start_date | append: "-01" | date: "%b %Y" }} – {% if job.end_date == "present" %}Present{% else %}{{ job.end_date | append: "-01" | date: "%b %Y" }}{% endif %}{% endif %}</span>
+          </div>
+          <p class="meta">{{ job.company }} · {{ job.location }}</p>
+          {% if job.highlights %}
+            <details>
+              <summary>Responsibilities</summary>
+              <ul>{% for h in job.highlights %}<li>{{ h }}</li>{% endfor %}</ul>
+            </details>
+          {% endif %}
+        </article>
+      {% endfor %}
+      </section>
+</div>

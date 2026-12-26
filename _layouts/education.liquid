@@ -1,0 +1,19 @@
+---
+layout: site
+---
+{% assign cv = site.data.cv.cv.sections %}
+<div class="wrap">
+      <section id="education">
+        <h2>Education</h2>
+        {% for school in cv.Education %}
+          <article class="card">
+            <div class="row">
+              <h4>{{ school.studyType }} in {{ school.area }}</h4>
+              <span class="when">{{ school.date | append: "-01" | date: "%b %Y" }}</span>
+            </div>
+            <p class="meta">{{ school.institution }} · {{ school.location }}</p>
+            <p class="meta">GPA {{ school.score }}. {{ school.highlights | join: " " }}</p>
+          </article>
+        {% endfor %}
+      </section>
+</div>

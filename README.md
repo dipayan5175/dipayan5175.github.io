@@ -1,63 +1,35 @@
 # Dipayan Banik Academic Portfolio
 
-This repository powers my GitHub Pages academic website at `dipayan5175.github.io`.
+Source for [dipayan5175.github.io](https://dipayan5175.github.io), built with [al-folio](https://github.com/alshedivat/al-folio) (Jekyll).
 
-The site is a single-page academic portfolio focused on research, publications, work experience, CV, and contact information.
+## Where to edit
 
-## Site Sections
+| Content | File |
+| --- | --- |
+| Bio and interest tags | `_pages/about.md` |
+| Role and affiliation | `_data/profile.yml` |
+| News | `_data/news.yml` |
+| Page layout and colors | `_layouts/site.liquid` (menu, styles, footer), one layout per page in `_layouts/` |
+| Publications  | `_bibliography/papers.bib` |
+| Experience, education, awards, service | `_data/cv.yml` |
+| Downloadable CV | `documents/Academic_CV-Dipayan.pdf` |
+| Profile links | `_data/socials.yml` |
+| Photo | `assets/img/website.jpg` |
+| Site settings | `_config.yml` |
 
-- Home
-- Education
-- Experience
-- Research
-  - Conference Papers
-  - Workshops
-  - Posters
-- Services
-- CV
-- Contact
+Each publication needs `keywords` set to `conference`, `workshop` or `poster`.
 
-## Key Files
+## Preview locally
 
-- `index.html` - Main website content and page structure.
-- `assets/css/style.css` - Custom styling for the template and academic publication layout.
-- `assets/js/main.js` - Template JavaScript for navigation, animation, and scrolling behavior.
-- `assets/img/website.jpg` - Sidebar/profile photo.
-- `assets/img/background.jpg` - Hero background image.
-- `documents/Academic_CV-Dipayan.pdf` - Linked academic CV.
-
-## Preview Locally
-
-Because this is a static site, it can be opened directly in a browser:
-
-```text
-index.html
-```
-
-For a local web server, run one of:
+With Docker running:
 
 ```powershell
-python -m http.server 8000
+docker compose up
 ```
 
-Then open:
+Then open http://localhost:8080.
 
-```text
-http://localhost:8000
-```
+## Deploying
 
-## Updating Content
-
-Most academic content is in `index.html`.
-
-Common updates:
-
-- Add accepted or under-review papers in the `Research` section.
-- Update publication links by editing the paper title anchor.
-- Add award notes using `publication-note`.
-- Replace `Academic_CV-Dipayan.pdf` when the CV changes.
-- Update profile and hero images in `assets/img/`.
-
-## Credits
-
-The site is adapted from the BootstrapMade iPortfolio template and customized for an academic portfolio.
+A push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to the `gh-pages` branch.
+GitHub Pages must be set to serve from `gh-pages` (Settings > Pages > Deploy from a branch).

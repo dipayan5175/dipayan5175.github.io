@@ -1,0 +1,86 @@
+cv:
+  name: Dipayan Banik
+  label: Software Engineering Researcher
+  sections:
+    Education:
+      - institution: Tennessee Technological University
+        location: Cookeville, TN
+        area: Computer Science (Data Science concentration)
+        studyType: B.S.
+        date: "2021-12"
+        score: "3.91 / 4.00"
+        highlights:
+          - "Dean's List, multiple semesters."
+    Experience:
+      - company: "Danovo Energy Solutions (A Quanta Services Company)"
+        position: "Engineer II"
+        location: "Raleigh, NC"
+        start_date: "2024-03"
+        end_date: "present"
+        highlights:
+          - "Designed and built a FastAPI microservice architecture to parallelize PSSE/PSCAD simulation workflows, pairing it with a TypeScript dashboard that enabled engineers to compare time-series results side by side."
+          - "Implemented channel classification and scoring logic to identify point-of-interconnection measurements from hundreds of raw simulation signals, reducing manual review effort during model analysis."
+          - "Produced GIS analysis, cartographic deliverables, and power-flow models for utility and data-center interconnection studies, supporting planning decisions with traceable technical outputs."
+          - "Developed Oracle APEX applications with PL/SQL procedures and database triggers to automate cross-functional engineering workflows and improve data consistency across teams."
+      - company: "Danovo Energy Solutions (A Quanta Services Company)"
+        position: "Engineer I"
+        location: "Raleigh, NC"
+        start_date: "2022-05"
+        end_date: "2024-03"
+      - company: "Adtran"
+        position: "Engineering Co-op"
+        location: "Huntsville, AL"
+        start_date: "2020-08"
+        end_date: "2021-08"
+        dates: "Aug – Dec 2020, May – Aug 2021"
+        highlights:
+          - "Built automated pytest coverage and executed smoke tests for the TA5000 switch module, validating Jira stories before release and strengthening regression confidence."
+          - "Migrated and modernized TA5k-fttp packages from Perforce to GitHub, streamlining developer workflows and reducing package pull time by roughly 50%."
+      - company: "Clayton Homes"
+        position: "Software Engineering Intern"
+        location: "Maryville, TN"
+        start_date: "2020-06"
+        end_date: "2020-08"
+        highlights:
+          - "Built and automated a quoting interface for Clayton Retailer Unit using AngularJS, ASP.NET MVC, and .NET, improving the consistency of quote generation for retail workflows."
+          - "Contributed to feature development, testing, and deployment coordination through Git, Jira, TeamCity, and Octopus Deploy, supporting a structured CI/CD release process."
+      - company: "Center for Energy Systems Research"
+        position: "Front End Developer"
+        location: "Cookeville, TN"
+        start_date: "2019-06"
+        end_date: "2019-08"
+        highlights:
+          - "Enhanced a live industrial monitoring dashboard for Oak Ridge National Laboratory's MIMIR tool using Chart.js and jQuery, improving visibility into equipment performance data."
+          - "Implemented frontend data-visualization updates to present efficiency metrics and real-time operating behavior, helping users interpret industrial equipment status more quickly."
+          - "Built an Arduino and Raspberry Pi simulation workflow to stream representative equipment variables into the dashboard, enabling test scenarios without relying on live industrial hardware."
+    "Academic Experience":
+      - company: "Tennessee Technological University"
+        position: "Undergraduate Teaching Assistant"
+        location: "Cookeville, TN"
+        start_date: "2018-08"
+        end_date: "2020-04"
+        highlights:
+          - "Supported introductory programming and data-structures courses by assisting with C++ labs, quizzes, and assignments, helping students translate core concepts into working code."
+          - "Mentored 30+ students per semester during lab sessions, debugging C++ programs and reinforcing software fundamentals through hands-on guidance."
+    Awards:
+      - title: Distinguished Mining Challenge Best Presentation Award
+        date: "2026"
+        awarder: Mining Software Repositories (MSR 2026)
+      - title: Summa Cum Laude
+        date: "2021"
+        awarder: Tennessee Technological University
+      - title: Best Poster Award Winner (Graduate Student Category)
+        date: "2020"
+        awarder: Tennessee Tech Student Research and Creative Inquiry
+      - title: International Merit Scholarship
+        date: "2017"
+        awarder: Tennessee Technological University
+      - title: International Multinational Enhancement Service Scholarship
+        date: "2017"
+        awarder: Tennessee Technological University
+    Service:
+      - bullet: "**Program Committee Member:** ICSE 2027 Artifact Evaluation; AgenticSE Workshop at AAAI 2027; BLP Workshop at NAACL 2027"
+      - bullet: "**Reviewer:** Empirical Software Engineering (EMSE), Agentic SE Special Issue; IEEE PES Grid Edge Technologies 2027"
+      - bullet: "**Professional Member:** ACM, IEEE"
+      - bullet: "**Treasurer:** Bangladesh Student Association, Tennessee Tech (2020–2021)"
+      - bullet: "**Student Volunteer:** InfoSec Conference Nashville (2021)"

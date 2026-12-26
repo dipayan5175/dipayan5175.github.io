@@ -1,0 +1,23 @@
+# Use "YYYY-MM". The page shows the last 3 months, or the 5 latest entries if nothing is that recent.
+- date: "2026-12"
+  text: "Our paper, *PyCoReX: An Empirical Evaluation of LLM-Based Agents for Commit-Time Breaking Change Detection in Python Open-Source Packages*, was accepted to the [**Agentic AI4SE Track at SANER 2027**](https://conf.researchr.org/details/saner-2027/saner-2027-agentic-ai4se-track/25/PyCoReX-An-Empirical-Evaluation-of-LLM-Based-Agents-for-Commit-Time-Breaking-Change-)."
+- date: "2026-12"
+  text: "Our paper, *Eyes on the SBOM Blind Spot: Vulnerable Source Code Import in Apache Java Projects*, was accepted as a talk proposal at the [**ChainSEC 2027 workshop at ICSE 2027**](https://chain-sec.github.io/)."
+- date: "2026-12"
+  text: Joined the Program Committee of [**ICSE 2027 Artifact Evaluation**](https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation).
+- date: "2026-11"
+  text: Joined the Program Committee of the [**Third Workshop on Bangla Language Processing (BLP) at NAACL 2027**](https://blp-workshop.github.io/organizers).
+- date: "2026-11"
+  text: Joined the Program Committee of the [**Agentic Software Engineering (AgenticSE) Workshop at AAAI 2027**](https://agenticse-aaai.github.io/).
+- date: "2026-11"
+  text: Reviewed for the **Empirical Software Engineering (EMSE)** journal special issue on [**Agentic Software Engineering**](https://emsejournal.github.io/special_issues/2026_SI_Agentic_SE.html).
+- date: "2026"
+  text: Received the **Distinguished Mining Challenge Best Presentation Award** at MSR 2026.
+- date: "2026"
+  text: Paper on test oracles in agent-authored code accepted at **IEEE AITest 2026** (Main Track).
+- date: "2026"
+  text: Paper on Python dependency resolution accepted at **FSE 2026** (FSE-AIWare Joint Competition Track).
+- date: "2026"
+  text: Two empirical studies of coding agents accepted at **MSR 2026** (Mining Challenge Track).
+- date: "2026"
+  text: Paper on the security debt of autonomous coding agents accepted at the **AgenticSE Workshop, KDD 2026**.
